@@ -1,0 +1,142 @@
+[
+  {
+    "slot_id": 1,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 2,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 3,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 4,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 5,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 6,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 7,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 8,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 9,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 10,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 11,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 12,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 13,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 14,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 15,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 16,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 17,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 18,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 19,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 20,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 21,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 22,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 23,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 24,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 25,
+    "occupied": false,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 26,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 27,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  },
+  {
+    "slot_id": 28,
+    "occupied": true,
+    "timestamp": "2026-02-09T17:04:51.627579"
+  }
+]
